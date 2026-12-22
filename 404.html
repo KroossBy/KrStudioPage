@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex"/>
+<title>[KR] Esta página no existe</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/juego.css"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:2rem;padding:2.5rem 1.1rem;background:#0a0a0a;color:#f5f5f0;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,sans-serif;text-align:center}
+main{width:100%}
+h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2.8rem,9vw,5.500rem);line-height:.95}
+h1 em{display:block;font-family:'Instrument Serif',serif;font-size:.72em;color:#8d8d88}
+.kg{margin:2rem auto}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.7rem 1.5rem;border-radius:100px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.1);color:#f5f5f0;font:600 .9rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn-pink{background:#c81e5c;border-color:#ff6bb5}
+:focus-visible{outline:2px solid #ff2d78;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="h">Se perdió el clip.<em>Esta página no existe.</em></h1>
+  <div class="kg" id="kg"></div>
+  <a class="btn btn-pink" id="home" href="/">Ir al inicio</a>
+</main>
+<script src="/juego.js"></script>
+<script>
+const en = !(navigator.language || 'es').toLowerCase().startsWith('es');
+if (en) {
+  document.documentElement.lang = 'en'; document.title = '[KR] Page not found';
+  document.getElementById('h').innerHTML = "Lost the clip.<em>This page doesn't exist.</em>";
+  document.getElementById('home').textContent = 'Go to home page';
+}
+krGame.mount(document.getElementById('kg'), { lang: () => en ? 'en' : 'es', talk: () => location.href = '/#contact' });
+</script>
+</body>
+</html>
