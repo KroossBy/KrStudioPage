@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>[KR] KR Studio — Edición y animación de videos cortos</title>
-<meta name="description" content="Edito y animo videos cortos para marcas y creadores. También hago páginas web para negocios locales."/>
+<meta name="description" content="Edito y animo videos cortos para marcas y creadores. También programo con Python y Java."/>
 <meta name="theme-color" content="#0a0a0a"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23f5f5f0'%3E[KR]%3C/text%3E%3C/svg%3E"/>
 <!-- Vista previa al compartir. Al cambiar de dominio, cambia también estas dos URL. -->
@@ -678,6 +678,14 @@ section[id]{scroll-margin-top:4.5rem}
 .pnote{font-size:.85rem;color:rgba(245,245,240,.68)}
 .sc .btn{align-self:flex-start;margin-top:auto}
 
+.pgrid{grid-template-columns:repeat(3,1fr)}
+select.fin{appearance:none;-webkit-appearance:none;cursor:pointer}
+select.fin option{color:#111;background:#fff}
+.ppack{align-self:flex-start;font-family:var(--sf);font-size:.88rem;font-weight:600;padding:.5rem .9rem;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.pknote{text-align:center;margin-top:1.6rem}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.pgrid{grid-template-columns:1fr}}
+
 /* Proceso */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:st}
 .step{counter-increment:st;padding:1.8rem 1.6rem 2rem}
@@ -985,58 +993,57 @@ section[id]{scroll-margin-top:4.5rem}
       <span class="lbl" data-i18n="services.label">[ Servicios ]</span>
       <h2 class="stitle" data-i18n-html="services.title">Qué hago<br/><em>y cuánto cuesta.</em></h2>
     </div>
-    <div class="sgrid">
-
-      <!-- Video corto: servicio principal -->
+    <div class="sgrid pgrid">
       <div class="sc fi">
-        <div class="sv sv-vid" aria-hidden="true"></div>
-        <h3 class="sn" data-i18n="services.video">Video corto</h3>
-        <p class="price"><em data-i18n="services.from">desde</em>15 USD</p>
-        <p class="sp" data-i18n="services.videodesc">Edición y animación en vertical para TikTok, Reels y Shorts. Incluye un cambio.</p>
-        <a class="btn" href="#contact" data-i18n="services.ask">Pedir un video</a>
+        <h3 class="sn" data-i18n="pk.ver.t">Vertical</h3>
+        <p class="price"><span data-i18n="pk.ver.p">$350 MXN</span></p>
+        <p class="pnote" data-i18n="pk.ver.s">1 video · 20 USD</p>
+        <p class="ppack" data-i18n="pk.ver.k">10 por $2,600 MXN · 145 USD</p>
+        <p class="sp" data-i18n="pk.ver.d">Clips de 1 a 3 minutos para TikTok, Reels y Shorts, sacados de tus partidas o streams.</p>
+        <a class="btn" href="#contact" data-i18n="services.askp">Lo quiero</a>
       </div>
-
-      <!-- Páginas web — clean CSS-only browser mockup -->
-      <div class="sc fi d1">
-        <div class="sv">
-          <div class="svbar">
-            <span class="svdot" style="background:#ff5f57"></span>
-            <span class="svdot" style="background:#febc2e"></span>
-            <span class="svdot" style="background:#28c840"></span>
-            <span class="svurl">tunegocio.com</span>
-          </div>
-          <!-- Clean visual mockup of a dark website layout -->
-          <div class="svb">
-            <div class="blk bimg" style="height:48px"></div>
-            <div style="height:.2rem"></div>
-            <div class="blk bh" style="width:55%"></div>
-            <div class="blk bp" style="width:90%"></div>
-            <div class="blk bp" style="width:78%"></div>
-            <div style="height:.25rem"></div>
-            <div class="blk bimg" style="height:36px"></div>
-            <div class="blk bimg" style="height:36px"></div>
-            <div style="height:.25rem"></div>
-            <div class="blk bh" style="width:65%"></div>
-            <div class="blk bp" style="width:88%"></div>
-            <div class="blk bp" style="width:70%"></div>
-            <div style="height:.25rem"></div>
-            <div style="display:flex;gap:.3rem">
-              <div class="blk" style="flex:1;height:30px;border-radius:4px"></div>
-              <div class="blk" style="flex:1;height:30px;border-radius:4px"></div>
-            </div>
-            <div style="height:.2rem"></div>
-            <div class="blk bh" style="width:50%"></div>
-            <div class="blk bp" style="width:92%"></div>
-            <div class="blk bp" style="width:60%"></div>
-          </div>
-        </div>
-        <h3 class="sn" data-i18n="services.web">Páginas web</h3>
-        <p class="price"><em data-i18n="services.from">desde</em>$3,500 MXN</p>
-        <p class="sp" data-i18n="services.webdesc">Para negocios locales que quieren que los encuentren y les escriban.</p>
-        <button class="btn" type="button" onclick="openPanel('p-portfolio',event)" data-i18n="services.websee">Ver páginas</button>
+      <div class="sc fi">
+        <h3 class="sn" data-i18n="pk.hor.t">Horizontal</h3>
+        <p class="price"><span data-i18n="pk.hor.p">$1,200 MXN</span></p>
+        <p class="pnote" data-i18n="pk.hor.s">1 video · 65 USD</p>
+        <p class="ppack" data-i18n="pk.hor.k">10 por $8,500 MXN · 470 USD</p>
+        <p class="sp" data-i18n="pk.hor.d">Videos de hasta 10 minutos para YouTube, con historia, ritmo, efectos y sonido.</p>
+        <a class="btn" href="#contact" data-i18n="services.askp">Lo quiero</a>
       </div>
-
+      <div class="sc fi">
+        <h3 class="sn" data-i18n="pk.ani.t">Animado</h3>
+        <p class="price"><span data-i18n="pk.ani.p">$850 MXN</span></p>
+        <p class="pnote" data-i18n="pk.ani.s">1 video · 45 USD</p>
+        <p class="ppack" data-i18n="pk.ani.k">2 por $1,500 MXN · 85 USD</p>
+        <p class="sp" data-i18n="pk.ani.d">Finanzas, documental o anuncio de hasta 1 minuto, vertical u horizontal. Más largo, a cotizar.</p>
+        <a class="btn" href="#contact" data-i18n="services.askp">Lo quiero</a>
+      </div>
+      <div class="sc fi">
+        <h3 class="sn" data-i18n="pk.chan.t">Canal de clips</h3>
+        <p class="price"><span data-i18n="pk.chan.p">$12,000 MXN</span></p>
+        <p class="pnote" data-i18n="pk.chan.s">Al mes · 665 USD</p>
+        <p class="ppack" data-i18n="pk.chan.k">20 clips verticales al mes</p>
+        <p class="sp" data-i18n="pk.chan.d">Me mandas tus streams, yo hago los clips y los subo a TikTok, Reels y Shorts.</p>
+        <a class="btn" href="#contact" data-i18n="services.askp">Lo quiero</a>
+      </div>
+      <div class="sc fi">
+        <h3 class="sn" data-i18n="pk.dos.t">Los dos formatos</h3>
+        <p class="price"><span data-i18n="pk.dos.p">+30%</span></p>
+        <p class="pnote" data-i18n="pk.dos.s">Sobre el precio del video</p>
+        <p class="ppack" data-i18n="pk.dos.k">Vertical y horizontal</p>
+        <p class="sp" data-i18n="pk.dos.d">¿Quieres el mismo video para TikTok y para YouTube? Te entrego las dos versiones. Ejemplo: un vertical de $350 queda en $455.</p>
+        <a class="btn" href="#contact" data-i18n="services.askp">Lo quiero</a>
+      </div>
+      <div class="sc fi">
+        <h3 class="sn" data-i18n="pk.prog.t">Programación</h3>
+        <p class="price"><span data-i18n="pk.prog.p">A cotizar</span></p>
+        <p class="pnote" data-i18n="pk.prog.s">Python · Java · JavaScript · SQL</p>
+        <p class="ppack" data-i18n="pk.prog.k">Proyectos a la medida</p>
+        <p class="sp" data-i18n="pk.prog.d">Automatizaciones, bots y programas. Me cuentas qué necesitas y te paso el precio.</p>
+        <a class="btn" href="#contact" data-i18n="services.askq">Pedir precio</a>
+      </div>
     </div>
+    <p class="pnote pknote fi" data-i18n="services.note">Precios de lanzamiento. Cada video incluye un cambio. Se paga el 50% para empezar y el resto al entregar.</p>
   </div>
 </section>
 
@@ -1131,7 +1138,8 @@ section[id]{scroll-margin-top:4.5rem}
       <div class="fg"><label class="fl" for="fn" data-i18n="form.name">Nombre o apodo</label><input class="fin" id="fn" type="text" autocomplete="name" required/></div>
       <div class="fg"><label class="fl" for="fe" data-i18n="form.mail">Correo</label><input class="fin" id="fe" type="email" autocomplete="email" required/></div>
       <div class="fg"><label class="fl" for="fp" data-i18n="form.phone">Teléfono (opcional)</label><input class="fin" id="fp" type="tel" autocomplete="tel"/></div>
-      <div class="fg"><label class="fl" for="fa" data-i18n="form.msg">¿Qué necesitas?</label><textarea class="fta" id="fa" placeholder="Un video, una página, para cuándo…" data-i18n-ph="form.msgph"></textarea></div>
+      <div class="fg"><label class="fl" for="ff" data-i18n="form.fmt">Formato del video</label><select class="fin" id="ff"><option value="Sin elegir" data-i18n="form.f0">Aún no sé</option><option value="Vertical 9:16" data-i18n="form.f1">Vertical (TikTok, Reels, Shorts)</option><option value="Horizontal 16:9" data-i18n="form.f2">Horizontal (YouTube)</option><option value="Los dos" data-i18n="form.f3">Los dos</option></select></div>
+      <div class="fg"><label class="fl" for="fa" data-i18n="form.msg">¿Qué necesitas?</label><textarea class="fta" id="fa" placeholder="Un video, un programa, para cuándo…" data-i18n-ph="form.msgph"></textarea></div>
       <button class="mbtn" id="fsend" type="submit" data-i18n="form.send">Enviar →</button>
       <p class="ferr" id="ferr" role="alert"></p>
     </form>
@@ -1532,6 +1540,19 @@ function closeModal(){
   m.classList.remove('open'); lockBehind(null);
 }
 
+/* Formulario y chat llegan por correo con Web3Forms. Esta llave es pública: solo sirve para escribirle a KR Studio. */
+const W3KEY='c5d32498-1a92-41e3-9ce2-6f1a0e2e231d';
+async function sendMail(data){
+  if(!W3KEY) throw 0;
+  const r=await fetch('https://api.web3forms.com/submit',{
+    method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    signal:AbortSignal.timeout(15000),
+    body:JSON.stringify({access_key:W3KEY,from_name:'KR Studio',...data})
+  });
+  const d=await r.json();
+  if(!d.success) throw 0;
+}
+
 async function submitForm(e){
   e.preventDefault();
   const val=id=>document.getElementById(id).value.trim();
@@ -1542,13 +1563,8 @@ async function submitForm(e){
   const btn=document.getElementById('fsend');
   btn.textContent=t('form.sending');btn.disabled=true;
   try{
-    const r=await fetch('https://formsubmit.co/ajax/kroossbyx@gmail.com',{
-      method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({Nombre:name,Correo:email,Telefono:val('fp')||'—',Mensaje:val('fa')||'—',
-        _subject:`Nuevo mensaje de ${name} — KR Studio`,_template:'table',_captcha:'false'})
-    });
-    const d=await r.json();
-    if(!(d.success==='true'||d.success===true)) throw 0;
+    await sendMail({subject:`Nuevo mensaje de ${name} — KR Studio`,email,
+      Nombre:name,Telefono:val('fp')||'—',Formato:val('ff'),Mensaje:val('fa')||'—'});
     document.getElementById('cform').hidden=true;
     document.getElementById('fok').textContent=t('form.ok');
   } catch{err.textContent=t('form.fail')}
@@ -1599,13 +1615,7 @@ async function answerChat(tx) {
   if (!mail && !discord) { say('chat.bad'); return renderChat(); }
   chat.step = 'sending'; renderChat();
   try {
-    const r = await fetch('https://formsubmit.co/ajax/kroossbyx@gmail.com', {
-      method:'POST', headers:{ 'Content-Type':'application/json', 'Accept':'application/json' },
-      body:JSON.stringify({ [mail ? 'Correo' : 'Discord']:tx, Mensaje:chat.need,
-        _subject:'Nuevo chat — KR Studio', _template:'table', _captcha:'false' })
-    });
-    const d = await r.json();
-    if (!(d.success === 'true' || d.success === true)) throw 0;
+    await sendMail({ subject:'Nuevo chat — KR Studio', ...(mail ? { email:tx } : { Discord:tx }), Mensaje:chat.need });
     say('chat.ok'); chat.step = 'done';
   } catch { say('chat.fail'); chat.step = 'reach'; }
   renderChat();
@@ -1667,6 +1677,39 @@ const i18n = {
     "tag.propio": "Proyecto propio",
     "tag.edicion": "Edición de práctica",
     "tag.cliente": "Cliente",
+    "pk.ver.t": "Vertical",
+    "pk.ver.p": "$350 MXN",
+    "pk.ver.s": "1 video · 20 USD",
+    "pk.ver.k": "10 por $2,600 MXN · 145 USD",
+    "pk.ver.d": "Clips de 1 a 3 minutos para TikTok, Reels y Shorts, sacados de tus partidas o streams.",
+    "pk.hor.t": "Horizontal",
+    "pk.hor.p": "$1,200 MXN",
+    "pk.hor.s": "1 video · 65 USD",
+    "pk.hor.k": "10 por $8,500 MXN · 470 USD",
+    "pk.hor.d": "Videos de hasta 10 minutos para YouTube, con historia, ritmo, efectos y sonido.",
+    "pk.ani.t": "Animado",
+    "pk.ani.p": "$850 MXN",
+    "pk.ani.s": "1 video · 45 USD",
+    "pk.ani.k": "2 por $1,500 MXN · 85 USD",
+    "pk.ani.d": "Finanzas, documental o anuncio de hasta 1 minuto, vertical u horizontal. Más largo, a cotizar.",
+    "pk.chan.t": "Canal de clips",
+    "pk.chan.p": "$12,000 MXN",
+    "pk.chan.s": "Al mes · 665 USD",
+    "pk.chan.k": "20 clips verticales al mes",
+    "pk.chan.d": "Me mandas tus streams, yo hago los clips y los subo a TikTok, Reels y Shorts.",
+    "pk.dos.t": "Los dos formatos",
+    "pk.dos.p": "+30%",
+    "pk.dos.s": "Sobre el precio del video",
+    "pk.dos.k": "Vertical y horizontal",
+    "pk.dos.d": "¿Quieres el mismo video para TikTok y para YouTube? Te entrego las dos versiones. Ejemplo: un vertical de $350 queda en $455.",
+    "pk.prog.t": "Programación",
+    "pk.prog.p": "A cotizar",
+    "pk.prog.s": "Python · Java · JavaScript · SQL",
+    "pk.prog.k": "Proyectos a la medida",
+    "pk.prog.d": "Automatizaciones, bots y programas. Me cuentas qué necesitas y te paso el precio.",
+    "services.note": "Precios de lanzamiento. Cada video incluye un cambio. Se paga el 50% para empezar y el resto al entregar.",
+    "services.askp": "Lo quiero",
+    "services.askq": "Pedir precio",
     "services.label": "[ Servicios ]",
     "services.title": "Qué hago<br/><em>y cuánto cuesta.</em>",
     "services.from": "desde",
@@ -1709,7 +1752,7 @@ const i18n = {
     "chat.sub": "Respuestas automáticas. Yo te contesto después.",
     "chat.hi": "¡Hola! Soy el chat de KR Studio. ¿Qué necesitas?",
     "chat.q1": "Un video",
-    "chat.q2": "Una página web",
+    "chat.q2": "Un programa",
     "chat.q3": "Saber precios",
     "chat.ask": "¡Va! ¿A qué correo o usuario de Discord te responde Christopher?",
     "chat.bad": "Eso no parece un correo ni un usuario de Discord. ¿Lo revisas?",
@@ -1732,8 +1775,13 @@ const i18n = {
     "form.name": "Nombre o apodo",
     "form.mail": "Correo",
     "form.phone": "Teléfono (opcional)",
+    "form.fmt": "Formato del video",
+    "form.f0": "Aún no sé",
+    "form.f1": "Vertical (TikTok, Reels, Shorts)",
+    "form.f2": "Horizontal (YouTube)",
+    "form.f3": "Los dos",
     "form.msg": "¿Qué necesitas?",
-    "form.msgph": "Un video, una página, para cuándo…",
+    "form.msgph": "Un video, un programa, para cuándo…",
     "form.send": "Enviar →",
     "form.sending": "Enviando…",
     "form.errname": "Escribe tu nombre.",
@@ -1764,6 +1812,39 @@ const i18n = {
     "tag.propio": "Personal project",
     "tag.edicion": "Practice edit",
     "tag.cliente": "Client",
+    "pk.ver.t": "Vertical",
+    "pk.ver.p": "$20 USD",
+    "pk.ver.s": "1 video · 350 MXN",
+    "pk.ver.k": "10 for $145 USD · 2,600 MXN",
+    "pk.ver.d": "Clips from 1 to 3 minutes for TikTok, Reels and Shorts, cut from your matches or streams.",
+    "pk.hor.t": "Horizontal",
+    "pk.hor.p": "$65 USD",
+    "pk.hor.s": "1 video · 1,200 MXN",
+    "pk.hor.k": "10 for $470 USD · 8,500 MXN",
+    "pk.hor.d": "Videos up to 10 minutes for YouTube, with story, pacing, effects and sound.",
+    "pk.ani.t": "Animated",
+    "pk.ani.p": "$45 USD",
+    "pk.ani.s": "1 video · 850 MXN",
+    "pk.ani.k": "2 for $85 USD · 1,500 MXN",
+    "pk.ani.d": "Finance, documentary or ad up to 1 minute, vertical or horizontal. Longer videos on request.",
+    "pk.chan.t": "Clip channel",
+    "pk.chan.p": "$665 USD",
+    "pk.chan.s": "Per month · 12,000 MXN",
+    "pk.chan.k": "20 vertical clips a month",
+    "pk.chan.d": "You send me your streams. I make the clips and post them to TikTok, Reels and Shorts.",
+    "pk.dos.t": "Both formats",
+    "pk.dos.p": "+30%",
+    "pk.dos.s": "On top of the video price",
+    "pk.dos.k": "Vertical and horizontal",
+    "pk.dos.d": "Want the same video for TikTok and YouTube? You get both versions. Example: a $20 vertical video comes to $26.",
+    "pk.prog.t": "Programming",
+    "pk.prog.p": "Custom quote",
+    "pk.prog.s": "Python · Java · JavaScript · SQL",
+    "pk.prog.k": "Custom projects",
+    "pk.prog.d": "Automations, bots and programs. Tell me what you need and I will send you a price.",
+    "services.note": "Launch prices. Every video includes one revision. 50% upfront, the rest on delivery.",
+    "services.askp": "I want this",
+    "services.askq": "Get a price",
     "services.label": "[ Services ]",
     "services.title": "What I do<br/><em>and what it costs.</em>",
     "services.from": "from",
@@ -1806,7 +1887,7 @@ const i18n = {
     "chat.sub": "Automatic replies. I'll answer you later.",
     "chat.hi": "Hi! I'm the KR Studio chat. What do you need?",
     "chat.q1": "A video",
-    "chat.q2": "A website",
+    "chat.q2": "A program",
     "chat.q3": "Pricing",
     "chat.ask": "Got it! What email or Discord username should Christopher reply to?",
     "chat.bad": "That doesn't look like an email or a Discord username. Can you check it?",
@@ -1829,8 +1910,13 @@ const i18n = {
     "form.name": "Name or nickname",
     "form.mail": "Email",
     "form.phone": "Phone (optional)",
+    "form.fmt": "Video format",
+    "form.f0": "Not sure yet",
+    "form.f1": "Vertical (TikTok, Reels, Shorts)",
+    "form.f2": "Horizontal (YouTube)",
+    "form.f3": "Both",
     "form.msg": "What do you need?",
-    "form.msgph": "A video, a website, your deadline…",
+    "form.msgph": "A video, a program, your deadline…",
     "form.send": "Send →",
     "form.sending": "Sending…",
     "form.errname": "Enter your name.",
