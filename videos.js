@@ -44,6 +44,16 @@ window.KR_VIDEOS = [
                 en: 'Gameplay by Clix, used with permission.' }
   },
   {
+    youtube: '', archivo: 'assets/clix2v2.mp4', portada: 'assets/clix2v2.jpg', previo: 'assets/clix2v2-previo.mp4', tipo: 'edicion',
+    titulo:   { es: '2v2 por la victoria', en: '2v2 for the win' },
+    objetivo: { es: 'Convertir un momento largo de stream en un vertical de 25 segundos.',
+                en: 'Turn a long stream moment into a 25-second vertical.' },
+    hecho:    { es: 'Cámara arriba y juego abajo, corte de pausas, zooms, color, subtítulos palabra por palabra y efectos de sonido en DaVinci Resolve.',
+                en: 'Facecam on top and gameplay below, pauses cut, zooms, color, word-by-word captions and sound effects in DaVinci Resolve.' },
+    credito:  { es: 'Clip del stream de Clix, con XSET Fran y Nina.',
+                en: "Clip from Clix's stream, with XSET Fran and Nina." }
+  },
+  {
     youtube: '', archivo: 'assets/rule72.mp4', portada: 'assets/rule72.jpg', previo: 'assets/rule72-previo.mp4', tipo: 'propio',
     titulo:   { es: 'La regla del 72', en: 'The Rule of 72' },
     objetivo: { es: 'Explicar un tema de finanzas en menos de 30 segundos, en inglés.',
